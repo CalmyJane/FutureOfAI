@@ -327,6 +327,10 @@ def stamp_pagelines(document, doc, pdf_path):
     for pi in pages:
         writer.pages[pi].merge_page(overlay.pages[pi])
         writer.pages[pi].compress_content_streams()  # merging leaves the page content uncompressed
+    # a print file needs no hyperlinks; KDP flags link annotations as "non-printable markings"
+    for pg in writer.pages:
+        if "/Annots" in pg:
+            del pg["/Annots"]
     writer.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
     writer.pdf_header = b"%PDF-1.6"  # keep the version WeasyPrint wrote for PDF/X-4 (pypdf defaults to 1.3)
     with open(pdf_path, "wb") as f:
