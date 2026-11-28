@@ -33,7 +33,7 @@ PLATFORM = os.environ.get("BOOK_PLATFORM", "kdp")
 ISBN = os.environ.get("BOOK_ISBN", "9798146717722")
 # German press law requires the name and a serviceable address of the publisher. With KDP the author is the
 # publisher: set BOOK_IMPRINT to the author's address or that of an imprint service, e.g. "Calmy Jane, c/o ..., ...".
-IMPRINT = os.environ.get("BOOK_IMPRINT", "[publisher address to be added]")
+IMPRINT = os.environ.get("BOOK_IMPRINT", "Jan Göbel, Adlzreiterstraße 9, 80337 München, Germany")
 
 NO_HYPHEN = ["DeepSeek", "ChatGPT", "GraphCast", "OpenAI", "DeepMind", "AlphaFold", "AlphaGo", "AlphaZero",
              "AlphaEvolve", "AlphaProof", "AlphaDev", "GitHub", "YouTube", "TikTok", "LinkedIn", "ImageNet",
