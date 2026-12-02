@@ -492,3 +492,11 @@ Report: review8/r-ch08.md.
 - S1 (l.253): done. "the cleanest test so far" replaced by "one direct test", and the preprint is noted as not peer-reviewed.
 - S2 (l.71): done. "privacy-preserving" now attributed to Anthropic ("what it describes as").
 - Could-not-verify items (Census BTOS ranges, QJE +36%, Humlum & Vestergaard revision, WGA wording, others): the report suggests no narrowing; left as cited.
+
+## Tenth review fixes (December 2026)
+
+- S1 (l.65 and Table 8.2 note): done. Checked in the BTOS National.xlsx (downloaded 2 December 2026): question 7 "do not know" 9.6–9.8% in the four periods before the "Super Intelligence" wording, then 13.9% and 13.3%; "no" fell from 65.8% to 61.9% and 61.6%. The new wording starts with the collection period beginning 19 October 2026. Text now says the latest figures are not strictly comparable; table note adds the October 2026 wording change.
+- S2 (l.245): done, as a paraphrase. TIME (1 May 2023) confirmed: the workers' labour "underpins the AI systems of Facebook, TikTok and ChatGPT", and they were employed by third-party outsourcing companies. Not used as a quotation.
+- S3 (l.277): the QJE abstract could not be reached, so the working-paper attribution is kept and "(earlier versions reported smaller effects)" added, as the report suggests.
+- S4 (l.202): done. 0.68 now described as the "central (median) estimate"; confirmed in the Aghion–Bunel PDF ("with a median estimate of 0.68pp").
+- Could-not-verify items: no narrowing suggested; left as cited.

@@ -589,3 +589,12 @@ Report: review8/r-ch07.md.
 - S2 (l.311, NTIA): done. Quotation now gives both halves of NTIA's symmetrical conclusion.
 - DeepSeek-V4-Pro size (caller's consistency check against ch02): l.272 and Table 7.5 cite the April 2026 preview technical report (`deepseekai2026deepseekv4`) and the table row is dated April 2026, so 1.6 trillion is correct for what they describe; left unchanged (1.7 trillion applies to the August official release).
 - Could-not-verify items (Microsoft capex, AI Index figures, ASML decimals, EU DUV extension, IEA figures): no narrowing suggested by the report; left as cited.
+
+## Tenth review fixes (December 2026)
+
+- S1 (l.191, xAI Colossus): done. Sentence now records that the Memphis and Shelby County Air Pollution Control Board dismissed the appeal as moot on 15 December 2025; confirmed on the SELC page (selc.org/?p=42203, fetched 2 December 2026).
+- S2 (Table 7.3 and l.184): done. Added a sentence and a table row giving the AI Index's figures (from Jegham et al. 2025) for medium-length prompts (about 1,000 input and 1,000 output tokens): 5–6 Wh at the low end of the top 15 to 21.9 Wh (GPT-5 high) and 23 Wh (DeepSeek V3.2), modelled. Checked against the AI Index 2026 ch. 1 PDF; the source's low-end model is "GPT-5 min (medium)", i.e. GPT-5 mini, so the reviewer's "GPT-5 at medium reasoning effort" was corrected to "GPT-5 mini at medium effort".
+- S3 (l.209): done. "bear this out" changed to "point the same way", and the Grok 4 estimate is flagged as one Epoch rates speculative (matches ch04 Table 4.3).
+- S4 (l.272): done. The Batch citation now sits on the proprietary-release statement; the Muse Spark Open date stays cited to Meta's post.
+- S5 (Table 7.5, Kimi K3): done. Display condition now gives the licence's thresholds (over 100 million monthly active users or over $20 million monthly revenue); confirmed in the Kimi K3 LICENSE, section 3.
+- Could-not-verify items: no narrowing suggested; left as cited.
