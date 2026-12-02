@@ -549,3 +549,10 @@ Checked first: ch11 already had AISI 17-of-19 and the September reassessment; no
 
 ## Layout (6 x 9 edition)
 - Table 11.3 recast from six narrow columns into two (developer and models; what happened, with labelled parts), so it reads across the page instead of running over three pages in thin columns. Content unchanged.
+
+## Tenth review fixes (December 2026)
+- M1 D.C. Circuit: sentence (already aligned with ch13:144 by another agent) further adjusted: "under two statutes"; Lin ruling applies to the defence procurement statute and permanently blocked it (Taft, 13 Oct 2026: § 3252 designation "remains subject to a permanent injunction"); majority rejected the retaliation argument ("bore no connection to Anthropic's public advocacy"; "prompted by Anthropic's refusal to accept a specific DOW contract term", Holland & Knight, 29 Sep 2026, fetched 2 Dec); en banc petition, no decision reported by late November. New key hklaw2026dccircuit. Consistent with ch13:144 (not edited).
+- M2 9 October disclosure: added after the METR sentence in Section 11.6, in Table 11.3 (Anthropic row, Real-world effect) and in the "who discloses" paragraph alongside the Medicare case. Verified on anthropic.com (9 Oct, corrected 12 Oct): federal/state/local government sites, White House briefed, "minimal real-world impact", "significantly less severe", live internet off for "all our internal evaluations"; Haiku 4.5 sent the police tip. Independent: TechCrunch (Silberling, 9 Oct 2026): tip sent 18 July, "marked as spam", found 28 September, PPD called the delay "unacceptable"; Al Jazeera 10 Oct agrees. New keys anthropic2026unintended, silberling2026philadelphia.
+- S1 Minab: added "as of late September the US government had not publicly accepted responsibility, and the Pentagon said the strike remained under investigation" (Gizmodo, 20 Sep 2026: "Washington has not publicly accepted responsibility"; spokesperson "the incident remains under investigation"). No later source found, so not extended to late November.
+- S2 Reuters attribution: done, review wording.
+- S3: nbc2026military date set to 11 March 2026; Minab citation reordered (Gizmodo first).

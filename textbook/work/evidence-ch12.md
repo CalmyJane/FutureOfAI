@@ -580,3 +580,9 @@ Checked first: ch12 named only GPT-6 Astra / GPT-5.6 Sol in the simulation parag
 - S3 ExploitGym parenthesis: done, moved into a following parenthetical sentence.
 - S4 Mythos 5.1 repetition: done; debate box now says "(see below)" without citation.
 - Could not verify items: no change suggested; left as is.
+
+## Tenth review fixes (December 2026)
+- M1 9 October disclosure: added after "METR had not published its findings" (Section 12.6), naming the Philadelphia police tip; sources anthropic2026unintended (company) and silberling2026philadelphia (TechCrunch, 9 Oct 2026), both fetched 2 Dec 2026.
+- S1 Mythos 5.1: LBC, 12 Oct 2026 confirmed ("The move led Anthropic to stop UK officials from reviewing its new Claude Mythos 5.1 chatbot"); attributed clause added to the passage and "reportedly at Washington's request" to the debate box.
+- S2 GPT-6.2 Astra: now says released 17 November before the institute retested (VentureBeat; consistent with ch03:449).
+- S3: "by its peak" changed to "by the afternoon of 11 July" (METR wording); the two Fortune/Al Jazeera paraphrases left as accurate.
