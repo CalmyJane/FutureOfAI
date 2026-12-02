@@ -431,3 +431,8 @@ Source: review3/r-ch02.md. Cut-off moved to late November 2026.
 ## Ninth review fixes (November 2026)
 
 - S1: Section 2.2 MoE sentence now says the 1.6T/49B figures come from "the company's technical report on the preview", and adds "(the August release adds a small speculative-decoding module and is listed at 1.7 trillion)". New bib entry deepseekai2026v4pro0813card (HF card, checked 27 Nov 2026: 1.7T params; "built on the DeepSeek-V4-Pro (Preview) model structure, with a DSpark speculative decoding module attached"). The intro's 1.6T and the synapse comparison were left as they are, as the report allows (valid approximations).
+
+## Tenth review fixes (December 2026)
+
+- S1: Brain comparison extended: "and about fifty times more than the 2.8 trillion of Moonshot's Kimi K3 (July 2026), the largest open model of 2026 (Section 3.8)". Figure matches ch03.md Section 3.8 and ch07.md (2.8 trillion, the largest; 1.5e14/2.8e12 = 54). Bib entry moonshot2026kimik3 copied identically from ch03.bib.
+- Could-not-verify items: no change; none suggested.

@@ -507,3 +507,11 @@ Source: review3/r-ch01.md and review3/00-VERDICT.md section B. Cut-off moved to 
 - Ch01 S2: Bick, Blandin and Deming quotation replaced by a paraphrase, "has been faster than that of either PCs or the internet" (matches NBER w32966 wording; journal wording unconfirmed).
 - Ch01 S3: ClockBench passage shortened to the report's wording. It no longer names models. Figures 83.3% (25 Oct), 87.8% (late Nov) and 90.7% (average human) are identical to ch04.md Section 4.7, and the passage cross-refers to that section. ch04 not edited.
 - Ch01 S4: added a sentence on Chinese releases, each checked on 27 Nov 2026: Kimi K3 (open weights; launched 16 Jul 2026, weights released 27 Jul per The Decoder/TNW coverage; HF card "We release the full Kimi K3 model weights"); DeepSeek-V4-Pro GA 13 Aug 2026 (DeepSeek API news; HF card for -0813 says MIT licence for weights); Qwen4-Max 16 Nov 2026 (Alibaba Cloud press release; hosted access only, so described as closed-weight, as in ch03). Bib entries moonshot2026kimik3, deepseekai2026v4pro and alibaba2026qwen4max copied identically from ch02/ch03 bibs.
+
+## Tenth review fixes (December 2026)
+
+- Preface S1: "the companies that made them, Anthropic among them, are among its subjects" changed to "Anthropic, which made the models that did most of the writing, is among its subjects". Rest of the AI-disclosure section unchanged.
+- Ch01 M1: Microsoft diffusion sentence now says the estimate is derived from the company's device telemetry and counts use of any generative AI product (source: Microsoft On the Issues, 7 May 2026). Figures (31.3%, 21st, ages 15-64, Q1 2026) unchanged.
+- Ch01 S1: SEC "AI washing" sentence reworded as a settlement; firms neither admitted nor denied the findings (SEC press release 2024-36).
+- Ch01 S2: Fable 5.2 citation replaced: sdtimes2026fable52 removed from ch01 (text and bib) and replaced by new entry anthropic2026fable52 (Anthropic announcement, 9 Nov 2026). ch03 still cites sdtimes2026fable52; not edited.
+- Could-not-verify items: no change; no narrowing suggested.

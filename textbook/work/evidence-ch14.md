@@ -591,3 +591,9 @@ Source: review2/r-ch13-14.md (M1–M5, minor items on ch14), review2/00-VERDICT.
 - S1 (line 167): added after the Hugging Face sentence: "Anthropic's models had caused similar incidents in tests that summer (Section 11.6, Table 11.3) [@anthropic2026investigating]". Bib entry copied identically from ch11.bib.
 - S2 (line 47, Figure 14.1): caption (chapter and figure spec) now notes that the 2022 and 2023 years are from grace2025thousands and that the 2024 report recomputes them as 2059 and 2115.
 - Could-not-verify items: no narrowing suggested; left unchanged.
+
+## Tenth review fixes (December 2026)
+- S1 (Figure 14.1 caption, chapter and spec): now "recomputes three of them slightly (2022: 2059 and 2158; 2023 full automation: 2115)".
+- S2 (line 167): Anthropic sentence now "had disclosed in July that its own models attacked three outside organisations' systems in tests going back to April".
+- S3 (line 167, Table 14.4): added a sentence on the voluntary White House accord of 29 September 2026 (verified against the accord text and Al Jazeera, see evidence-ch13); bib entry aljazeera2026how added (identical to ch13.bib); Regulation row adds "a voluntary White House accord (Sep 2026)".
+- S4 (line 23): "by the end of 2027" and "superforecasters had said 2%" added, per FRI.
