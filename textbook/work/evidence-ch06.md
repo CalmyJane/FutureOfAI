@@ -515,3 +515,15 @@ Source: review4/r-ch06.md and review4/r-production.md S9 (26 November 2026).
 - M1: Verified arXiv:2503.21934 v6 (25 Nov 2026), Table 1: DeepSeek-R1 (05/28) 12.6/42 (30.0%), Gemini 2.5 Pro 10.3 (24.5%), o3 9.1 (21.7%), o4-mini 8.0 (19.0%); all others <= 2.0 (< 5%). Text and Table 6.2 updated; bib entry pinned to v6 (url, howpublished, urldate 2026-11-27). No figure spec covers Table 6.2.
 - S1: Verified the Rubinstein page (checked 27 Nov 2026): independent Lean checks by Rubinstein and Sutherland cover the five theorems, RH and GRH for Dirichlet L-functions; Sernau et al. compact 76,000-line edition posted 25 Nov, passed Comparator 26 Nov. Sentence added; new bib entry rubinstein2026alpoge. "No complete human-readable proof" kept.
 - S2: Tao ranking narrowed to the three results announced that day.
+
+## Tenth review fixes (December 2026)
+
+Source: review10/r-ch06.md (2 December 2026). Each item checked against its source on 2 December 2026.
+
+- **M1 (Alpöge "cynical view", legally sensitive).** Checked The Next Web (constantin2026riemann): "There is an obvious cynical view, to do with the timing, but it is false," he wrote; the article does not say what the view is. Removed the book's gloss ("namely that the announcement was meant to help the share price"). Text now reports the debut timing, that shares fell that day ("Anthropic's shares fell on Friday"), and Alpöge's words verbatim, attributed, with no interpretation.
+- **S1 (compact rewrite).** Checked Rubinstein's page: original checked by Lean's kernel and nanoda; 25 November rewrite by Luke Sernau with colleagues at Anthropic, about 76,000 lines, accepted by six kernels, with Sutherland's runs reaching the same verdict. Sentence rewritten as suggested.
+- **S2 (OpenAI "cannot rule out").** VentureBeat, 8 Sept 2026: "while unlikely, it cannot rule out". Qualifier restored.
+- **S3 (models used).** Buckmaster statement PDF: "Anthropic's Claude, OpenAI's Codex". Now "AI models from Anthropic and OpenAI".
+- **S4 (Riemann claim buried).** New paragraph headed "*A larger claim the same day.*"; "no complete human-readable proof of the Riemann hypothesis claim, and no peer review, existed".
+- **S5 (Lamzouri).** arXiv:2609.02882 is a preprint (v1 2 Sept, v2 8 Sept 2026). Now "posted a preprint with".
+- **S6.** 'digested' changed to double quotation marks.

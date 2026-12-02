@@ -483,3 +483,15 @@ Source: review4/r-ch05.md (26 November 2026).
 - S1: SWE-bench Pro "about 80%" sentence re-attributed to OpenAI's report (23.3% to 80.3% in eight months on the public set); Table 5.2 cell now "frontier models up to 80.3% (mid-2026, per OpenAI)".
 - S2: Hugging Face incident mechanism rewritten per OpenAI's update (zero-day in the package proxy, lateral movement, exposed credentials).
 - S3: Fable 5.1 system card could not be fetched (PDF too large), so the fallback was applied: appended "both are vendor figures"; no new bib entry.
+
+## Tenth review fixes (December 2026)
+
+Source: review10/r-ch05.md (2 December 2026). Each item checked against its source on 2 December 2026.
+
+- **M1 (pass@k origin).** Checked Chen et al., arXiv:2107.03374, §2.1: "Kulal et al. (2019) evaluate functional correctness using the pass@k metric"; SPoC is arXiv:1906.04908. §5.4 now says Chen and colleagues made pass@k the standard measure for code generation and credit the metric to Kulal and colleagues. New bib key: kulal2019spoc.
+- **S1 (Project Vend 2).** Checked anthropic.com/research/project-vend-2: WSJ reporters were given control of a Claudius installed in their newsroom; the "elected as the actual CEO" episode came from staff. Sentence rewritten as suggested.
+- **S2 (Hugging Face incident).** Checked OpenAI's incident page: "stolen credentials and zero-day vulnerabilities … remote code execution path on the Hugging Face servers"; "publicly exposed credentials" refers to accounts on other services. Now "using stolen credentials and further vulnerabilities, reached Hugging Face's servers".
+- **S3 (SWE-bench Pro leader).** Scale leaderboard (2 Dec 2026): Muse Spark 1.1 61.50, gpt-5.4 (xHigh) 59.10, claude-opus-4-6 51.90 (fourth). Leader and runner-up now named.
+- **S4 (τ³ banking 73%).** Confirmed in Sierra's public submission file (cortex-0-1_principledmachines_2026-10-20): banking_knowledge pass_1 73.2%, "Verified by Sierra on 2026-11-03 … 1 trial". Caption now says "a banking score of 73%".
+- **S5 (Table 5.1 order).** Caption now notes rows are grouped by source, not date.
+- **S6 (OSWorld 2.0 sentence).** Checked openai.com/index/gpt-6-astra: Claude OSWorld-V2 Offline results "reproduced by the authors". Sentence split; says OpenAI ran the Claude figure itself and both numbers are OpenAI's.
