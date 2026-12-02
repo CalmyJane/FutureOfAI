@@ -597,3 +597,4 @@ Source: review2/r-ch13-14.md (M1–M5, minor items on ch14), review2/00-VERDICT.
 - S2 (line 167): Anthropic sentence now "had disclosed in July that its own models attacked three outside organisations' systems in tests going back to April".
 - S3 (line 167, Table 14.4): added a sentence on the voluntary White House accord of 29 September 2026 (verified against the accord text and Al Jazeera, see evidence-ch13); bib entry aljazeera2026how added (identical to ch13.bib); Regulation row adds "a voluntary White House accord (Sep 2026)".
 - S4 (line 23): "by the end of 2027" and "superforecasters had said 2%" added, per FRI.
+- Coordinator (production review): CAISSI renaming dated to the September 2026 executive order, as in Chapter 12.

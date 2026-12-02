@@ -45,7 +45,7 @@ Where a figure redraws published data, its caption names the source; where a dia
 
 ## What "as of November 2026" means
 
-The evidence in this book was gathered and checked between October and late November 2026. Some of it will date quickly: the names of the leading models, benchmark scores, the details of export controls, and which provisions of new laws are in force. Other parts will last much longer: how neural networks learn, why scaling works, how to read a randomised trial, what makes a risk hard to govern. Time-sensitive numbers are given with the year they refer to, so that readers can look for newer figures and compare. Dollar amounts are US dollars.
+The evidence in this book was gathered and checked between October and early December 2026. Some of it will date quickly: the names of the leading models, benchmark scores, the details of export controls, and which provisions of new laws are in force. Other parts will last much longer: how neural networks learn, why scaling works, how to read a randomised trial, what makes a risk hard to govern. Time-sensitive numbers are given with the year they refer to, so that readers can look for newer figures and compare. Dollar amounts are US dollars.
 
 ## How the book was made
 
