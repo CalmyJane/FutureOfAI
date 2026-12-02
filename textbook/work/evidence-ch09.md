@@ -562,3 +562,11 @@ Source: review2/r-ch09-10.md (Ch9 items), 00-VERDICT C15/C18, FIX-BRIEF.md.
 - S1 Pew model comparison: done, review wording. Main tests used Claude Opus 4.6; on a subset of questions Opus 11.4 vs GPT-5.1 13.3 points ("slightly better"), and Pew said either would mislead; 12.4-point average across waves kept. New key pew2026how (not present elsewhere) for the model-comparison page.
 - S2 "Talarico won his seat" changed to "Talarico won the Senate race".
 - Could not verify items: no change suggested; left as is.
+
+## Tenth review fixes (December 2026)
+
+- **S1 (SpaceXSI)**: line 246 now reads "in October Musk said it would become SpaceXSI, a name its X account took within days" (Tesla North, 10 October 2026, per report). Matching change made in ch03.md (Section 3 RL paragraph, about line 389).
+- **S2 (OpenAI October 2026 report)**: paraphrase replaced with the report's wording: models used "mainly as writing aids, for internal reports, articles and social media comments"; operations placing content in real media outlets "tend to have more potential reach".
+- **Could not verify, Costello correction (line 144)**: one further web search (2 December 2026) found only the Retraction Watch report of the expression of concern of 11 June 2026; no independent report of rescission or erratum. Text left unchanged; flagged for a human check of DOIs 10.1126/science.aej2383 and 10.1126/science.aem1178.
+- Other "could not verify" items: no narrowing suggested; left unchanged.
+- Coordinator: "which it later rescinded" removed; the rescission could not be confirmed (science.org blocked; only the June 2026 expression of concern found via Retraction Watch). The correction itself was confirmed in earlier rounds.

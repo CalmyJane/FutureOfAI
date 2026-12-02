@@ -489,3 +489,12 @@ Scanner (review/uncited.py) now reports 0 uncited blocks; pandoc --citeproc clea
 ## Ninth review fixes (November 2026)
 - S1 (optional) Character.AI fine: done. Grounds now read "privacy notice, age verification and other GDPR duties" (Garante, 9 Jul 2026: also no DPIA and late EU representative). Existing key garante2026character kept.
 - Could not verify items: no change suggested; left as is.
+
+## Tenth review fixes (December 2026)
+
+- **M1 (Epic case study lesson)**: replaced with the report's wording: the first evaluation showed a gap with vendor claims; in the second (Wong et al. 2026) the updated model's discrimination matched Epic's reported figures (AUROC 0.83-0.86) but varied between hospitals; the lesson is that a model has to be checked where it is used.
+- **S1 (state suits against OpenAI)**: added "OpenAI says it is continuing to add safeguards for younger users, and no court had ruled on any of the suits by late November 2026" (OpenAI response as reported in coverage of the Oregon filing, @opb2026oregon; paraphrase, no quotation).
+- **S2 (cross-reference Section 11.6)**: skipped. Grep shows Section 11.6 (ch11.md:229) does describe California's suit of 16 November 2026, so the reference is correct; Section 12.2 (ch12.md:100) also mentions it.
+- **S3**: "A few months earlier, in autumn 2023" changed to "The previous autumn, in 2023".
+- **S4 (MASAI)**: 105,934 (randomised) changed to 105,915 (women screened and analysed, 82/53,043 and 93/52,872; AJMC summary 29 January 2026), matching the rates quoted. Earlier log entries recording 105,934 refer to the number randomised.
+- "Could not verify" items: no narrowing suggested; left unchanged.
