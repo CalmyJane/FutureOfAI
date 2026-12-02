@@ -505,3 +505,10 @@ Report: review3/r-ch03.md. Cut-off now late November 2026.
 
 ## Ninth review fixes (November 2026)
 - S1: added the announced SpaceXSI rename at first mention, pointing to Section 9.8 (wording as in Chapter 9).
+
+## Tenth review fixes (December 2026)
+- M1: Checked Zheng et al. (arXiv 2306.05685) directly: "all of them exhibit strong position bias"; repetitive-list failure 91.3% / 91.3% / 8.7% (GPT-4), "GPT-4 defends significantly better"; "our study cannot determine whether the models exhibit a self-enhancement bias". LLM-judge sentence rewritten as suggested; line 377 still stands.
+- S1: Kept the SpaceXSI wording already matching ch09:246 ("a name its X account took within days"). Split the sentence, added the missing verb ("said in September 2026 that Grok 4.7 was trained with ..."; quotation re-checked as contiguous on spacexsi.com/news/grok-4-7), "weighted towards problems that take many hours", and cited the previously unused `frank2026why` (identical to ch09.bib). Chapter 9 unchanged.
+- S2: Gemma 3 ablation now attributed to "a model with three such local layers per global layer".
+- S3: Table 3.9 Gemini 4 row: limits labelled "Argon:"; "Both released first to cyber defenders".
+- S4: "Anthropic says it routes requests that its classifiers flag as distillation attempts".

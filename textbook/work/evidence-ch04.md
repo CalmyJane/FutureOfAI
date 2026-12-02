@@ -467,3 +467,8 @@ Report: review3/r-ch04.md. Cut-off now late November 2026.
 ## Seventh review fixes (November 2026)
 
 - r-production S5: Downloaded METR's https://metr.org/assets/benchmark_results_1_1.yaml (27 Nov 2026). Its header reads "doubling_time_in_days: # excludes points with central estimate p50 > 16 hrs"; all_time_stitched 187.778, from_2023_on 128.744 (104.428–158.012). The 129/188-day figures are METR's own fit, not a refit, and exclude the Mythos Preview (early) point. Chapter 4 now says "On METR's fit in the same data file, which excludes such points…"; Chapter 14 now says "the doubling times METR fitted in its later data file (last updated in September 2026), which exclude points above 16 hours" (replacing "a refit with one more model, added in May 2026"). Made by the ch11/ch12 fixer as the one permitted consistency change in each file.
+
+## Tenth review fixes (December 2026)
+- S1: "the three largest points plotted", plus a parenthesis that Grok 4 (Table 4.3, 5 × 10^26^) is left out of Figure 4.2 because Epoch rates it "speculative".
+- S2: GPU-hour gap sentence now lists "three things" in a parallel list.
+- S3: "GPT-6 Pro in ChatGPT (the "Pro" setting of GPT-6 Astra)".
