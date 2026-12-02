@@ -6,7 +6,7 @@ Reviewed 2 December 2026 against `textbook/chapters/ch03.md` and `textbook/bib/c
 
 Ready to print after one small correction (M1). The chapter is accurate to an unusual degree: every table the author says was computed was recomputed here and matches, and every 2026 release fact that could be reached on the web checked out. The remaining items are a stale company name, one broken sentence, and two places where a source is paraphrased slightly more strongly than it reads.
 
-Balance between companies is acceptable in both directions. Anthropic's own interpretability results carry an explicit "a company's studies of its own system" caveat, and Anthropic's reward-hacking study is reported next to OpenAI's incident. OpenAI, Google, xAI/SpaceX, Meta, DeepSeek, Moonshot and Alibaba claims are consistently marked as company statements. One mild Anthropic-centred passage is noted in S5.
+Balance between companies is acceptable in both directions. Anthropic's own interpretability results carry an explicit "a company's studies of its own system" caveat, and Anthropic's reward-hacking study is reported next to OpenAI's incident. OpenAI, Google, xAI/SpaceX, Meta, DeepSeek, Moonshot and Alibaba claims are consistently marked as company statements. One mild Anthropic-centred passage is noted in S4.
 
 ## MUST change before printing
 
@@ -35,19 +35,14 @@ Balance between companies is acceptable in both directions. Anthropic's own inte
 - Evidence: arXiv:2503.19786 (Gemma 3 Technical Report), architecture section: "we have 1 global for every 5 local layers"; ablation: "the "global only" configuration results in a memory overhead of 60%, while this is reduced to less than 15% with 1:3 and sliding windows of 1024".
 - Change to: "…in the developers' ablation, a model with three such local layers per global layer cut the KV-cache memory overhead at a 32,000-token context from 60% to under 15% [@gemmateam2025gemma3]."
 
-### S3. Qwen3.5's attention layers are "gated attention", and the layer count sentence could say so in one word
-- Where: textbook/chapters/ch03.md:255
-- Text now: "Qwen3.5-397B-A17B keeps the pattern, with full attention in 15 of its 60 layers [@qwen2026qwen35]."
-- Problem: none of substance (confirmed: 60 layers = 15 × (3 Gated DeltaNet + 1 Gated Attention)); optional precision only. No change required. Listed so the author knows it was checked against the model card.
-
-### S4. Table 3.9, Gemini 4 row: say which model the "cyber defenders" clause covers
+### S3. Table 3.9, Gemini 4 row: say which model the "cyber defenders" clause covers
 - Where: textbook/chapters/ch03.md:444
 - Text now: "1-million-token limit shared by input and output (output up from 64,000); text, image, video and audio input; released first to cyber defenders"
 - Problem: UNCLEAR — true for both models, but the row mixes Argon's API limits with a release policy; a reader cannot tell. Both Google posts confirm staged release to cyber defenders first.
 - Evidence: Google blog, 30 Sep 2026 (Argon): "rolling out to a set of trusted cyber defenders"; output limit raised to 1M "up from 64K". Google blog, 28 Oct 2026 (Carbon): available "to a subset of cyber defenders this week". Gemini API docs: 1,048,576 "unified input and output token limit".
 - Change to: "Argon: 1-million-token limit shared by input and output (output up from 64,000); text, image, video and audio input. Both released first to cyber defenders"
 
-### S5. Distillation paragraph gives only Anthropic's countermeasures
+### S4. Distillation paragraph gives only Anthropic's countermeasures
 - Where: textbook/chapters/ch03.md:461
 - Text now: "Distillation also works on a competitor's outputs. Anthropic routes requests its classifiers flag as distillation attempts to an older model [@anthropic2026fable], and since Fable 5.1 has applied an "anti-distillation safeguard" that…"
 - Problem: balance (minor) — both facts are confirmed, but the only evidence offered that competitors distil from rivals is one company's description of its own defences, and that company's models wrote the book. A reader may take "distillation attempts" as established fact.
@@ -96,4 +91,4 @@ Confirmed against sources fetched on 2 December 2026:
 
 ## Tally
 
-Claims checked: about 190. Confirmed: about 180. Wrong or unsupported: 1 (M1). Outdated: 1 (S1). Unclear or balance: 3 (S2, S4, S5). Could not verify: about 8 (listed above).
+Claims checked: about 190. Confirmed: about 180. Wrong or unsupported: 1 (M1). Outdated: 1 (S1). Unclear or balance: 3 (S2, S3, S4). Could not verify: about 8 (listed above).
